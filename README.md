@@ -30,7 +30,7 @@ data/dnadiff/           # Data files and checkpoints
   random_masks/  # Precomputed random masks for imputation experiments
   filtered_hca_data.hdf5 # Preprocessed fetus scRNA-seq data
   filtered_heart_data.hdf5 # Preprocessed heart scRNA-seq data
-figs/          # Figures and visualizations
+simulated_data_figures/ # Figures, tables and samples written by simulated_data.ipynb
 src/            # Source code for CountsDiff
 scripts/       # Hyperparameter sweep and evaluation scripts
 images_guided.ipynb # Jupyter notebook for guided generation examples on image data
